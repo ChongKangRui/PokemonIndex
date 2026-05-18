@@ -1,0 +1,12 @@
+div{
+    display: inline-block;
+     text-align: center;
+}
+
+img{
+    display: block;
+}
+
+span{
+    text-align: center;
+}
